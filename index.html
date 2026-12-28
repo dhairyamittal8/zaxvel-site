@@ -1,43 +1,163 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Zaxvel | Check your brief's record citations</title>
-<meta name="description" content="Zaxvel checks the record citations in your brief against your exhibits. In development, for solo and small-firm litigators.">
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font:17px/1.6 system-ui,-apple-system,Segoe UI,sans-serif;background:#faf8f4;color:#161b26}
-.w{max-width:880px;margin:0 auto;padding:0 24px}
-header{padding:24px 0;font:700 22px Georgia,serif;letter-spacing:.02em}
-.hero{padding:72px 0 56px}
-h1{font:700 clamp(36px,6vw,60px)/1.1 Georgia,serif;max-width:16ch}
-.lead{margin:22px 0 32px;font-size:20px;max-width:54ch;color:#454c5c}
-.btn{display:inline-block;background:#1d3a6e;color:#fff;text-decoration:none;padding:13px 24px;border-radius:6px;font-weight:600}
-.tag{display:inline-block;border:1px solid #c9b98f;color:#6d5a22;border-radius:20px;padding:2px 12px;font-size:13px;margin-bottom:20px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;padding:40px 0;border-top:1px solid #e3ddd0}
-h2{font:700 20px Georgia,serif;margin-bottom:6px}
-.grid p{color:#454c5c}
-footer{border-top:1px solid #e3ddd0;padding:28px 0 48px;font-size:14px;color:#6b7180}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zaxvel | Check every record cite before you file</title>
+  <meta name="description" content="Zaxvel is being built to check the record citations in your brief against your exhibits, for solo and small-firm litigators.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <meta property="og:title" content="Zaxvel | Check every record cite before you file">
+  <meta property="og:description" content="Zaxvel is being built to check the record citations in your brief against your exhibits, for solo and small-firm litigators.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://zaxvel.me/">
 </head>
 <body>
-<div class="w">
-<header>Zaxvel</header>
-<main>
-<section class="hero">
-<span class="tag">In development</span>
-<h1>Check every record cite before you file.</h1>
-<p class="lead">Zaxvel is being built to check the record citations in your brief against your exhibits, for solo and small-firm litigators.</p>
-<a class="btn" href="mailto:dhairyamittal8@gmail.com?subject=Zaxvel%20demo">Ask for a demo</a>
-</section>
-<section class="grid">
-<div><h2>Bring the brief</h2><p>Start with the draft you plan to file and the exhibits it cites.</p></div>
-<div><h2>Check each cite</h2><p>Each record citation is compared with the page it points to.</p></div>
-<div><h2>Review the flags</h2><p>You look at anything that does not match and decide what to change.</p></div>
-</section>
-</main>
-<footer>Zaxvel is a software tool in development. It is not a law firm, does not give legal advice, and does not replace your own review of a filing.</footer>
-</div>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="wordmark" href="index.html">
+        <span class="mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M5 6h14M5 10h10M5 14h14M5 18h7" stroke="#f6f1e7" stroke-width="1.8" stroke-linecap="round"/><path d="M15 17.5l2 2 4-5" stroke="#c4a15a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+        Zaxvel
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav-links" id="site-nav" aria-label="Main">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="how.html">How it works</a>
+        <a href="faq.html">FAQ</a>
+        <a class="btn" href="mailto:dhairyamittal8@gmail.com?subject=Zaxvel%20demo">Ask for a demo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow">In development</span>
+          <h1>Check every record cite before you file.</h1>
+          <p class="lead">Zaxvel is being built to check the record citations in your brief against your exhibits, for solo and small-firm litigators.</p>
+          <div class="hero-actions">
+            <a class="btn" href="mailto:dhairyamittal8@gmail.com?subject=Zaxvel%20demo">Ask for a demo</a>
+            <a class="btn btn-ghost" href="how.html">See the three steps</a>
+          </div>
+          <p class="hero-note">You review every flag and decide what to change.</p>
+        </div>
+
+        <figure class="sheet" aria-label="Fictional example of a record citation check">
+          <div class="sheet-bar">
+            <span>Fictional example</span>
+            <span>Record cite check</span>
+          </div>
+          <div class="sheet-body">
+            <div class="pane">
+              <h3>The brief says</h3>
+              <p>The lease was signed on March 3. <span class="cite">Ex. 4 at 12</span></p>
+              <p>The cited page is the page the brief points to.</p>
+            </div>
+            <div class="pane">
+              <h3>The exhibit says</h3>
+              <p>Exhibit 4, page 12: “Signed: <span class="hl-src">March 13</span>.”</p>
+              <p>The date on the cited page is <span class="hl-bad">March 13</span>.</p>
+            </div>
+          </div>
+          <div class="pane">
+            <div class="flag-row">
+              <span>The citation and the page do not match.</span>
+              <span class="chip chip-flag">Flag for review</span>
+            </div>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="workflow">
+      <div class="wrap">
+        <p class="kicker">The work</p>
+        <h2>Three steps, then you decide.</h2>
+        <p class="section-lead">Zaxvel is being built around the draft you already plan to file and the exhibits that draft cites.</p>
+        <div class="cards">
+          <article class="card">
+            <div class="num">01</div>
+            <h3>Bring the brief</h3>
+            <p>Start with the draft you plan to file and the exhibits it cites.</p>
+          </article>
+          <article class="card">
+            <div class="num">02</div>
+            <h3>Check each cite</h3>
+            <p>Each record citation is compared with the page it points to.</p>
+          </article>
+          <article class="card">
+            <div class="num">03</div>
+            <h3>Review the flags</h3>
+            <p>You look at anything that does not match and decide what to change.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap split">
+        <div>
+          <p class="kicker">What it is for</p>
+          <h2>A last look at the record cites in the draft.</h2>
+          <p class="section-lead">A record citation tells the reader where in the exhibits a fact lives. Zaxvel is being built to compare that citation with the page it names, so a mismatch is easier to see before filing.</p>
+        </div>
+        <ul class="list">
+          <li>
+            <strong>The brief you plan to file</strong>
+            The starting point is the draft, with the record citations already in it.
+          </li>
+          <li>
+            <strong>The exhibits those cites point to</strong>
+            Each citation is compared with the page it points to.
+          </li>
+          <li>
+            <strong>Your review of the flags</strong>
+            Anything that does not match comes back to you. You decide what to change.
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="wrap who">
+        <div>
+          <p class="kicker">Who it is for</p>
+          <h2>Solo and small-firm litigators.</h2>
+          <p class="section-lead">Zaxvel is being built for lawyers who file briefs that cite a record and need a careful check of those citations against the exhibits.</p>
+        </div>
+        <aside class="panel">
+          <h3>Still in development</h3>
+          <p>The product is not generally available. If you want to see the work in progress, ask for a demo and we will follow up by email.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="wrap cta-box">
+        <div>
+          <p class="kicker">Demo</p>
+          <h2>Ask for a demo.</h2>
+          <p class="section-lead">Email opens with the subject “Zaxvel demo” already filled in.</p>
+        </div>
+        <a class="btn" href="mailto:dhairyamittal8@gmail.com?subject=Zaxvel%20demo">Ask for a demo</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <p>Zaxvel is a software tool in development. It is not a law firm, does not give legal advice, and does not replace your own review of a filing.</p>
+      <div class="footer-links">
+        <a href="how.html">How it works</a>
+        <a href="faq.html">FAQ</a>
+        <a href="mailto:dhairyamittal8@gmail.com?subject=Zaxvel%20demo">Ask for a demo</a>
+      </div>
+    </div>
+  </footer>
+  <script src="site.js"></script>
 </body>
 </html>
